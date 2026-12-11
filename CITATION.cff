@@ -20,7 +20,7 @@ authors:
     given-names: "Moisés Oswaldo"
     affiliation: "Instituto de Minerales CIMEX, Facultad de Minas, Universidad Nacional de Colombia, Medellín, Colombia"
 repository-code: "https://github.com/andresmm63/mp1-ball-mill-energy.git	"
-# doi: 10.5281/zenodo.XXXXXXX   # add after the first Zenodo release
+# doi: 10.5281/zenodo.25102665   # add after the first Zenodo release
 keywords:
   - ball mill
   - mill power draw
