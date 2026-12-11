@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Pipeline outputs (regenerate with ./run_all.sh)
+results/run*/
+
+# Confidential plant data must never be committed
+data/raw/
+*.xlsx
+!data/synthetic/synthetic_historian.xlsx
+*_clean.csv
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

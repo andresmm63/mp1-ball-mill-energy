@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software archive."
+title: "Code for: Power-throughput decoupling in industrial wet ball milling"
+version: 1.0.0
+date-released: 2026-12-11   # update to the release date
+license: MIT
+type: software
+authors:
+  - family-names: "Muñoz-García"
+    given-names: "Andrés M."
+    affiliation: "Grupo de Geofísica y Ciencias de la Computación (GGC3), Institución Universitaria ITM, Medellín, Colombia"
+    orcid: "https://orcid.org/0009-0007-1207-8824"
+  - family-names: "Duque-Gómez"
+    given-names: "Luis"
+    affiliation: "Grupo de Geofísica y Ciencias de la Computación (GGC3), Institución Universitaria ITM, Medellín, Colombia"
+  - family-names: "Pérez-Galeano"
+    given-names: "Sebastián"
+    affiliation: "Grupo de Geofísica y Ciencias de la Computación (GGC3), Institución Universitaria ITM, Medellín, Colombia"
+  - family-names: "Bustamante-Rúa"
+    given-names: "Moisés Oswaldo"
+    affiliation: "Instituto de Minerales CIMEX, Facultad de Minas, Universidad Nacional de Colombia, Medellín, Colombia"
+repository-code: "https://github.com/andresmm63/mp1-ball-mill-energy.git	"
+# doi: 10.5281/zenodo.XXXXXXX   # add after the first Zenodo release
+keywords:
+  - ball mill
+  - mill power draw
+  - specific energy
+  - Bond work index
+  - hydrocyclone classification
+  - soft sensor
+  - time-series validation
+preferred-citation:
+  type: article
+  title: "Power-throughput decoupling in industrial wet ball milling"
+  authors:
+    - family-names: "Muñoz-García"
+      given-names: "Andrés M."
+      affiliation: "Grupo de Geofísica y Ciencias de la Computación (GGC3), Institución Universitaria ITM, Medellín, Colombia"
+      orcid: "https://orcid.org/0009-0007-1207-8824"
+    - family-names: "Duque-Gómez"
+      given-names: "Luis"
+      affiliation: "Grupo de Geofísica y Ciencias de la Computación (GGC3), Institución Universitaria ITM, Medellín, Colombia"
+    - family-names: "Pérez-Galeano"
+      given-names: "Sebastián"
+      affiliation: "Grupo de Geofísica y Ciencias de la Computación (GGC3), Institución Universitaria ITM, Medellín, Colombia"
+    - family-names: "Bustamante-Rúa"
+      given-names: "Moisés Oswaldo"
+      affiliation: "Instituto de Minerales CIMEX, Facultad de Minas, Universidad Nacional de Colombia, Medellín, Colombia"
+  journal: "Mining, Metallurgy & Exploration"
+  year: 2027   # update on acceptance
+  status: submitted

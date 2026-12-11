@@ -1,0 +1,36 @@
+{
+  "title": "Code for: Power-throughput decoupling in industrial wet ball milling",
+  "upload_type": "software",
+  "description": "Python code (functional style, fixed seeds) for the energy-performance, Bond-efficiency, hydrocyclone-partition and time-series-validated predictive analyses of an industrial closed-circuit wet ball mill grinding cement raw material (manuscript submitted to Mining, Metallurgy & Exploration). The confidential plant data are not included; a synthetic workbook with the same layout lets the full pipeline run.",
+  "creators": [
+    {
+      "name": "Muñoz-García, Andrés M.",
+      "affiliation": "Grupo de Geofísica y Ciencias de la Computación (GGC3), Institución Universitaria ITM, Medellín, Colombia",
+      "orcid": "0009-0007-1207-8824"
+    },
+    {
+      "name": "Duque-Gómez, Luis",
+      "affiliation": "Grupo de Geofísica y Ciencias de la Computación (GGC3), Institución Universitaria ITM, Medellín, Colombia"
+    },
+    {
+      "name": "Pérez-Galeano, Sebastián",
+      "affiliation": "Grupo de Geofísica y Ciencias de la Computación (GGC3), Institución Universitaria ITM, Medellín, Colombia"
+    },
+    {
+      "name": "Bustamante-Rúa, Moisés Oswaldo",
+      "affiliation": "Instituto de Minerales CIMEX, Facultad de Minas, Universidad Nacional de Colombia, Medellín, Colombia"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "ball mill",
+    "mill power draw",
+    "specific energy",
+    "Bond work index",
+    "hydrocyclone classification",
+    "soft sensor",
+    "time-series validation"
+  ],
+  "language": "eng"
+}
